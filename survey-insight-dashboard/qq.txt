@@ -1,0 +1,20 @@
+Summart for current filters:
+- Responses: 4
+- Avg satisfaction (1-5): 3.00
+- NPS: -100.0 (Promoters: 0.0%, Detractors: 100.0%)
+- Top issue category: Training (2 mentions)
+
+Top correlation-based drivers (not causation):
+- recommend_0_10: corr=+1.00(Positive driver (higher relates to higher satisfaction))
+- overtime_hours: corr=+0.83(Positive driver (higher relates to higher satisfaction))
+- sentiment_score: corr=+0.82(Positive driver (higher relates to higher satisfaction))
+- training_hours: corr=+0.50(Positive driver (higher relates to higher satisfaction))
+- tenure_months: corr=-0.33(Negative driver (higher relates to lower satisfaction))
+
+Comment sentiment (simple) avg score= -0.25
+Top Keywords: too(1), much(1), workload(1), great(1), team(1), good(1), communication(1), slow(1)
+
+Focus area (top 3 issues by share):
+- Training: 50.0%
+- Scheduling: 25.0%
+- Workload: 25.0%

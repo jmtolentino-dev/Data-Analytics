@@ -1,0 +1,27 @@
+[
+    {
+        "date": "2026-03-18 15:13",
+        "day_name": "Wednesday",
+        "category": "Health",
+        "options_considered": "Go to gym / Stay home",
+        "final_decision": "Stayed Home",
+        "confidence": 2,
+        "mood": "Tired",
+        "outcome": "Bad",
+        "notes": "Felt Lazy after work",
+        "ai_feedbacl": "Low-confidence decision. Try gathering more information before choosing. Outcome was not ideal. Review what signals you may have missed. Health decisions often improve when tied to routune and consistency."
+    },
+    {
+        "date": "2026-03-18 15:22",
+        "day_name": "Wednesday",
+        "title": "Study vs Watch Netflix",
+        "category": "Study",
+        "options_considered": "Study Python / Watch Netflix",
+        "final_decision": "Studied Python",
+        "confidence": 4,
+        "mood": "Focused",
+        "outcome": "Good",
+        "notes": "Completed project progress",
+        "ai_feedback": "Strong confidence detected. You seem clear about this decision. Focused mood usually supports better decision-making. Positive outcome. This is a useful decision pattern to repeat. Study choices are strongest when linked to schedule and deadlines."
+    }
+]

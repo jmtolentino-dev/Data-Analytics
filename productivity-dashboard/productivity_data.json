@@ -1,0 +1,32 @@
+[
+    {
+        "date": "2026-02-14",
+        "category": "Coding",
+        "hours": 2.0
+    },
+    {
+        "date": "2026-02-14",
+        "category": "Gym",
+        "hours": 1.0
+    },
+    {
+        "date": "2026-02-14",
+        "category": "Reading",
+        "hours": 1.0
+    },
+    {
+        "date": "2026-02-14",
+        "category": "Coding",
+        "hours": 2.0
+    },
+    {
+        "date": "2026-02-14",
+        "category": "Other",
+        "hours": 8.0
+    },
+    {
+        "date": "2026-02-15",
+        "category": "Other",
+        "hours": 5.0
+    }
+]

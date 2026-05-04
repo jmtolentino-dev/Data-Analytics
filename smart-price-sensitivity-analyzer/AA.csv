@@ -1,0 +1,6 @@
+Product,Base_Price,Base_Demand,Elasticity,Cost
+Laptop,1200,500,-1.4,800
+Headphones,200,1200,-1.8,90
+Coffee Maker,150,800,-1.2,70
+Smartphone,900,700,-1.6,600
+Desk Chair,300,600,-1.1,150

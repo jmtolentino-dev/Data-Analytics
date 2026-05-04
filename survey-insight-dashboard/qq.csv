@@ -1,0 +1,5 @@
+date,department,region,satisfaction_1_5,recommend_0_10,issue_category,tenure_months,overtime_hours,training_hours,comments,month,dayofweek,is_weekend,sentiment_score
+2025-08-20,Sales,Ontario,2,2,Training,32,0.7,0.0,too much workload,2025-08-01,2,0,-2
+2025-08-20,Sales,Manitoba,3,3,Scheduling,0,0.4,2.8,great team,2025-08-01,2,0,1
+2025-08-20,Operations,BC,4,4,Training,17,9.0,2.3,good communication,2025-08-01,2,0,1
+2025-08-20,Operations,Ontario,3,3,Workload,43,5.1,4.6,slow tools,2025-08-01,2,0,-1

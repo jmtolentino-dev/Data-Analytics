@@ -1,0 +1,107 @@
+[
+    {
+        "date": "2026-02-13",
+        "study": 5.0,
+        "sleep": 8.0,
+        "mood": 7,
+        "productivity": 8
+    },
+    {
+        "date": "2026-02-13",
+        "study": 2.0,
+        "sleep": 4.0,
+        "mood": 1,
+        "productivity": 4
+    },
+    {
+        "date": "2026-02-13",
+        "study": 4.0,
+        "sleep": 8.0,
+        "mood": 10,
+        "productivity": 8
+    },
+    {
+        "date": "2026-02-13",
+        "study": 4.0,
+        "sleep": 8.0,
+        "mood": 10,
+        "productivity": 8
+    },
+    {
+        "date": "2026-02-13",
+        "study": 4.0,
+        "sleep": 8.0,
+        "mood": 10,
+        "productivity": 8
+    },
+    {
+        "date": "2026-02-15",
+        "study": 2.0,
+        "sleep": 2.0,
+        "mood": 1,
+        "productivity": 3
+    },
+    {
+        "date": "2026-02-16",
+        "study": 2.0,
+        "sleep": 2.0,
+        "mood": 1,
+        "productivity": 3
+    },
+    {
+        "date": "2026-02-17",
+        "study": 3.0,
+        "sleep": 5.0,
+        "mood": 5,
+        "productivity": 6
+    },
+    {
+        "date": "2026-02-18",
+        "study": 8.0,
+        "sleep": 9.0,
+        "mood": 5,
+        "productivity": 6
+    },
+    {
+        "date": "2026-02-19",
+        "study": 8.0,
+        "sleep": 9.0,
+        "mood": 5,
+        "productivity": 6
+    },
+    {
+        "date": "2026-02-20",
+        "study": 8.0,
+        "sleep": 9.0,
+        "mood": 5,
+        "productivity": 6
+    },
+    {
+        "date": "2026-02-21",
+        "study": 8.0,
+        "sleep": 9.0,
+        "mood": 5,
+        "productivity": 6
+    },
+    {
+        "date": "2026-02-22",
+        "study": 8.0,
+        "sleep": 9.0,
+        "mood": 5,
+        "productivity": 6
+    },
+    {
+        "date": "2026-02-22",
+        "study": 7.0,
+        "sleep": 9.0,
+        "mood": 8,
+        "productivity": 8
+    },
+    {
+        "date": "2026-02-28",
+        "study": 6.0,
+        "sleep": 7.0,
+        "mood": 5,
+        "productivity": 5
+    }
+]

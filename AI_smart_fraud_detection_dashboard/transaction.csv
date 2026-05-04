@@ -1,0 +1,11 @@
+Transaction_ID,Customer_ID,Amount,Time,Location,Device,Transaction_Type,Previous_Fraud,Transaction_Day,Is_International,Is_Fraud
+T001,C001,120,10,Canada,Mobile,Online,0,Monday,0,0
+T002,C002,5000,2,USA,Desktop,Online,1,Friday,1,1
+T003,C003,60,14,Canada,Mobile,In-Store,0,Tuesday,0,0
+T004,C004,9000,3,UK,Desktop,Online,0,Wednesday,0,0
+T005,C005,300,11,Canada,Tablet,Online,0,Saturday,0,0
+T006,C006,7000,1,USA,Mobile,Online,1,Sunday,1,1
+T007,C007,150,16,Canada,Desktop,In-Store,0,Monday,0,0
+T008,C008,2500,23,UK,Tablet,Online,1,Friday,1,1
+T009,C009,90,13,Canada,Mobile,In-Store,0,Tuesday,0,0
+T010,C010,4000,4,USA,Desktop,Online,1,Sunday,1,1

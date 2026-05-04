@@ -1,0 +1,6 @@
+Date,Store_ID,Product_ID,Category,Units_Sold,Inventory_Level,Price,Discount,Region
+2025-01-01,S001,P101,Electronics,5,80,499.99,0.10,East
+2025-01-02,S002,P102,Clothing,8,45,399.99,0.15,West
+2025-01-03,S003,P103,Books,12,60,19.99,0.05,North
+2025-01-04,S004,P104,Grocery,4,55,70.11,0.10,South
+2025-01-05,S004,P105,Clothing,7,89,40.77,0.20,South

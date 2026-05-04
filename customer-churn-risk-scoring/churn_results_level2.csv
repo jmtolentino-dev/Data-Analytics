@@ -1,0 +1,9 @@
+customer_id,risk_score,risk_category,churn_probability,revenue_at_risk,top_drivers
+1001,0.00,Low Risk,0.050,6.00,
+1002,39.13,Low Risk,0.363,14.52,new_tenure:20; low_spend:15; not_premium:10
+1003,23.48,Low Risk,0.238,19.03,some_complaints:10; not_premium:10; slightly_inactive:7
+1004,82.61,High Risk,0.711,14.22,very_new_tenure:30; very_low_spend:25; many_complaints:25
+1005,17.39,Low Risk,0.189,18.91,some_complaints:10; not_premium:10
+1006,36.52,Low Risk,0.342,32.51,many_complaints:25; not_premium:10; slightly_inactive:7
+1007,23.48,Low Risk,0.238,17.60,mid_tenure:10; some_complaints:10; slightly_inactive:7
+1008,0.00,Low Risk,0.050,2.50,
